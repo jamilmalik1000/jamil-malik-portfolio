@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { profile } from "@/data/portfolio";
+import { siteUrl } from "@/lib/site";
 import { themeInitScript } from "@/lib/theme-script";
 
 const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space", display: "swap" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const jet = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jet", display: "swap" });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const description =
   "Jamil Malik: Software Engineer and Full Stack Developer building MERN & MEAN applications, React Native apps, offline-first POS suites, AI voice calling bots and VoIP dialer systems.";
 
