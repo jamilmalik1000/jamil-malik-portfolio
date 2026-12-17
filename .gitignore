@@ -8,3 +8,6 @@ next-env.d.ts
 
 # original photo (a copy lives in public/jamil-malik.jpg)
 /WhatsApp Image*
+
+.vercel
+.env*
